@@ -1,0 +1,60 @@
+# -------------------------
+#  Ignore datasets
+# -------------------------
+data/raw/
+data/processed/
+data/splits/
+data/examples/
+
+# If dataset folders have other names, ignore them too:
+*.wav
+*.mp4
+*.avi
+*.m4a
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Large temporary files
+*.zip
+*.tar
+*.tar.gz
+
+# -------------------------
+#  Python / PyTorch stuff
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.pkl
+
+
+# -------------------------
+#  Environment files
+# -------------------------
+# Do NOT ignore environment.yml (we keep it)
+# But ignore all conda folders created locally
+.env/
+venv/
+env/
+*/env/
+*/venv/
+conda-meta/
+.envrc
+
+
+# -------------------------
+#  System files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+#  Misc
+# -------------------------
+*.tmp
+*.log
